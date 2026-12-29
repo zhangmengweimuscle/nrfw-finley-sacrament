@@ -1,0 +1,6 @@
+LIBRARY winhttp
+EXPORTS
+    WinHttpOpen
+    WinHttpCloseHandle
+    WinHttpGetProxyForUrl
+    WinHttpGetIEProxyConfigForCurrentUser
